@@ -67,7 +67,7 @@ yt-dlp https://cdn-server.com/efgh5678.mp4 -o downloads/Season 1/The Kingsroad
 
 ## Legal Disclaimer
 
-This tool is intended for personal use only. Users are responsible for ensuring they comply with copyright laws and the terms of service of any websites they interact with. The authors do not endorse or promote the downloading of copyrighted content without permission.
+This tool is intended strictly for educational purposes and lawful, authorized use (such as public-domain or openly licensed media, or content for which you have explicit permission). Users are solely responsible for ensuring compliance with all applicable copyright laws and the terms of service of any websites they interact with. The authors do not endorse, promote, or assist with the unauthorized downloading of copyrighted content. See [DISCLAIMER.md](DISCLAIMER.md) for the full disclaimer and [SECURITY.md](SECURITY.md) for security reporting guidelines.
 
 ## License
 
