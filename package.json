@@ -10,7 +10,7 @@
     "down": "docker-compose down"
   },
   "author": "",
-  "license": "ISC",
+  "license": "MIT",
   "dependencies": {
     "axios": "^1.20.0",
     "cheerio": "^1.0.0-rc.12",
