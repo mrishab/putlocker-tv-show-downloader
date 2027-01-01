@@ -1,7 +1,7 @@
 version: "2.1"
 services:
   app:
-    image: node:22.6.0-slim
+    image: node:26.15.1-slim
     container_name: putlocker-node
     entrypoint: ['node', "--inspect=0.0.0.0:${DEBUG_PORT}", 'src/index.js']
     working_dir: /app
